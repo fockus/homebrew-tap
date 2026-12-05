@@ -4,8 +4,8 @@ class MemoryBank < Formula
   desc "Long-term project memory for AI coding agents (Claude Code, Cursor, etc.)"
   homepage "https://github.com/fockus/skill-memory-bank"
   # url/sha256 updated after each release (brew bump-formula-pr or manual)
-  url "https://files.pythonhosted.org/packages/5a/7f/2a9aaff6fc05fde850f378e59355bbfb3f97823afe5d39edfd9c6ece1047/memory_bank_skill-5.7.0.tar.gz"
-  sha256 "043a5627619d6ebdccc516536a0f80efb866462fc5765167e600efd2c14551d3"
+  url "https://files.pythonhosted.org/packages/8e/4e/461921d865d3b753223d038d14653f3ee7a56ecbc4670c6b77c812cd5a65/memory_bank_skill-5.7.1.tar.gz"
+  sha256 "80d35b2f43b523972be9f9b366f1ac62c64d68d034956631472feddab5c91ebd"
   license "MIT"
   head "https://github.com/fockus/skill-memory-bank.git", branch: "main"
 
